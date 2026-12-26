@@ -14,12 +14,13 @@
       --rule: #e2ddd6;
       --paper: #fffdf9;
       --bg: #efebe4;
+      --serif: Georgia, "Times New Roman", Times, serif;
     }
     * { box-sizing: border-box; }
     html { -webkit-text-size-adjust: 100%; }
     body {
       margin: 0;
-      font-family: Georgia, "Times New Roman", Times, serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       font-size: 17px;
       line-height: 1.45;
       color: var(--text);
@@ -37,6 +38,7 @@
     a:hover { text-decoration: underline; }
 
     /* Header */
+    header h1, h2, .summary, .lang .name { font-family: var(--serif); }
     header h1 {
       margin: 0;
       font-size: 2.6rem;
@@ -240,7 +242,7 @@
     </p>
   </header>
 
-  <p class="summary">I am a Databricks trainer looking to help people use the platform to its fullest extent.</p>
+  <p class="summary">Engineer by training, teacher by choice. I help data teams get the most out of Databricks, from their first notebook to production pipelines.</p>
 
   <section>
     <h2>Databricks certifications</h2>
