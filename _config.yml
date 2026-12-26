@@ -1,3 +1,5 @@
-theme: jekyll-theme-cayman
 title: Bence Tóth
-description: Bence Tóth's web page - under development
+description: Bence Tóth – Databricks trainer
+exclude:
+  - scripts
+  - readme.md
