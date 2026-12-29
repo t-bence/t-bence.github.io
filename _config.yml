@@ -1,5 +1,6 @@
-title: Bence Tóth
-description: Bence Tóth – Databricks trainer
+title: Bence Tóth | Databricks Trainer and Consultant
+description: Bence Tóth is a Databricks trainer and consultant specialising in data engineering, machine learning, generative AI, and hands-on enablement for data teams.
 exclude:
+  - cv.html
   - scripts
   - readme.md

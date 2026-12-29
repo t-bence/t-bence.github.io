@@ -3,393 +3,434 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bence Tóth – Databricks trainer</title>
-  <meta name="description" content="Bence Tóth, PhD – Databricks trainer and consultant at DATAPAO. CV, certifications and contact details.">
+  <title>Bence Tóth | Databricks Trainer and Consultant</title>
+  <meta name="description" content="Bence Tóth is a Databricks trainer and consultant specialising in data engineering, machine learning, generative AI, and hands-on enablement for data teams.">
   <link rel="canonical" href="https://www.bencetoth.eu/">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <meta name="theme-color" content="#0b5563">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.bencetoth.eu/">
+  <meta property="og:site_name" content="Bence Tóth">
+  <meta property="og:title" content="Bence Tóth | Databricks Trainer and Consultant">
+  <meta property="og:description" content="Hands-on Databricks training and consulting in data engineering, machine learning and generative AI.">
+  <meta property="og:image" content="https://www.bencetoth.eu/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Portrait of Bence Tóth, Databricks trainer and consultant">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Bence Tóth",
+    "honorificSuffix": "PhD",
+    "jobTitle": "Databricks trainer and consultant",
+    "url": "https://www.bencetoth.eu/",
+    "image": "https://www.bencetoth.eu/img/bence_toth.jpeg",
+    "worksFor": { "@type": "Organization", "name": "DATAPAO", "url": "https://datapao.com/" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Budapest", "addressCountry": "HU" },
+    "knowsLanguage": ["hu", "en", "de"],
+    "knowsAbout": ["Databricks", "Apache Spark", "Data engineering", "Machine learning", "MLflow", "Generative AI"],
+    "sameAs": ["https://www.linkedin.com/in/bencetothphd/", "https://github.com/t-bence"]
+  }
+  </script>
+
   <style>
     :root {
-      --text: #1a1a1a;
-      --muted: #595959;
-      --accent: #b8432f;
-      --rule: #e2ddd6;
-      --paper: #fffdf9;
-      --bg: #efebe4;
+      --text: #13232b;
+      --muted: #4d5d66;
+      --accent: #0b5563;
+      --accent-dark: #073c47;
+      --rule: #d3dce0;
+      --paper: #ffffff;
+      --bg: #e8eef0;
       --serif: Georgia, "Times New Roman", Times, serif;
     }
     * { box-sizing: border-box; }
-    html { -webkit-text-size-adjust: 100%; }
+    html { -webkit-text-size-adjust: 100%; scroll-padding-top: 4.5rem; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       font-size: 17px;
-      line-height: 1.45;
+      line-height: 1.5;
       color: var(--text);
-      background: var(--bg);
+      background: var(--paper);
     }
-    main {
-      max-width: 820px;
-      margin: 2.5rem auto;
-      padding: 3.5rem 4rem 3rem;
+    a { color: var(--accent); text-underline-offset: 0.18em; }
+    a:hover { color: var(--accent-dark); }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    p { margin: 0; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 2rem; }
+    .skip {
+      position: absolute;
+      left: -999px;
+      z-index: 20;
+      padding: 0.6rem 1rem;
+      background: var(--paper);
+    }
+    .skip:focus { left: 1rem; top: 0.5rem; }
+
+    /* Navigation */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
       background: var(--paper);
       border-top: 6px solid var(--accent);
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+      border-bottom: 1px solid var(--rule);
     }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-
-    /* Header */
-    header h1, h2, .summary, .lang .name { font-family: var(--serif); }
-    header h1 {
-      margin: 0;
-      font-size: 2.6rem;
-      font-weight: 400;
-      font-variant: small-caps;
-      letter-spacing: 0.02em;
-      line-height: 1;
-    }
-    header .role {
-      margin: 0.35rem 0 0;
-      font-size: 1.2rem;
-    }
-    header .contact {
-      margin: 0.3rem 0 0;
-      font-size: 0.95rem;
-      color: var(--muted);
-    }
-    .summary {
-      margin: 1.8rem 1.5rem 0;
-      font-style: italic;
-      font-size: 1.15rem;
-      text-align: center;
-    }
-
-    /* Section headings, as in the docx */
-    h2 {
-      display: flex;
-      align-items: center;
-      gap: 0.8rem;
-      margin: 2.2rem 0 0.6rem;
-      font-size: 1.15rem;
-      font-weight: 400;
-      font-variant: small-caps;
-      letter-spacing: 0.05em;
-      color: var(--muted);
-    }
-    h2::after {
-      content: "";
-      flex: 1;
-      height: 1px;
-      background: var(--rule);
-    }
-
-    .entry { margin: 0.9rem 0 0 1.2rem; }
-    .entry-head {
+    .topbar .wrap {
       display: flex;
       justify-content: space-between;
-      align-items: baseline;
-      gap: 1rem;
+      align-items: center;
+      min-height: 3.4rem;
     }
-    h3 {
-      margin: 0;
-      font-size: 1.05rem;
-      font-weight: 700;
-    }
-    h3 .org { font-weight: 400; }
-    .when {
-      flex-shrink: 0;
-      font-size: 0.9rem;
-      color: var(--muted);
-      font-variant-numeric: oldstyle-nums;
-    }
+    .topbar a { color: var(--text); text-decoration: none; }
+    .topbar a:hover { color: var(--accent); }
+    .brand { font-size: 1.1rem; font-weight: 700; }
+    .topbar ul { display: flex; gap: 1.8rem; margin: 0; padding: 0; list-style: none; font-size: 0.95rem; }
+    .topbar li a { display: block; padding: 0.4rem 0; }
 
-    /* "-" bullets, as in the docx */
-    ul { margin: 0.25rem 0 0; padding-left: 1.4rem; }
-    li { margin: 0.12rem 0; }
-    li::marker { content: "–  "; color: var(--muted); }
-    .entry ul { margin-left: 0.2rem; }
-    section > ul { margin-left: 1.2rem; }
+    /* Hero */
+    .hero { background: var(--bg); }
+    .hero .wrap {
+      display: grid;
+      grid-template-columns: 1fr 300px;
+      gap: 4rem;
+      align-items: center;
+      padding-top: 4.5rem;
+      padding-bottom: 4.5rem;
+    }
+    h1 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: 3.8rem;
+      font-weight: 400;
+      font-variant: small-caps;
+      letter-spacing: 0.01em;
+      line-height: 1;
+    }
+    .role { margin-top: 0.6rem; font-size: 1.35rem; }
+    .lead { margin-top: 1.6rem; max-width: 36em; font-size: 1.15rem; }
+    .place { margin-top: 0.9rem; color: var(--muted); }
+    .photo { width: 100%; aspect-ratio: 1; border-radius: 50%; overflow: hidden; }
+    .photo img { display: block; width: 100%; height: auto; transform: scale(1.02); }
+    .actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.8rem; }
+    .button {
+      display: inline-block;
+      padding: 0.7rem 1.3rem;
+      border: 2px solid var(--accent);
+      border-radius: 4px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .button:hover { background: var(--accent-dark); border-color: var(--accent-dark); color: #fff; }
+    .button.secondary { background: transparent; color: var(--accent-dark); }
+    .button.secondary:hover { background: var(--accent-dark); color: #fff; }
+
+    /* Sections */
+    section { padding: 3.6rem 0 0; }
+    h2 {
+      margin: 0 0 1.2rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--rule);
+      font-family: var(--serif);
+      font-size: 1.9rem;
+      font-weight: 400;
+      line-height: 1.2;
+    }
+    h3 { margin: 0; font-size: 1.1rem; line-height: 1.35; }
+    .intro { max-width: 42em; margin-bottom: 1.4rem; }
+
+    /* Services */
+    .services { display: grid; grid-template-columns: 1fr 1fr; gap: 0 3rem; }
+    .services p { margin-top: 0.4rem; }
+    .training { padding: 2rem; border-radius: 4px; background: var(--accent); color: #fff; }
+    .training > div + div { margin-top: 1.8rem; }
+    .training h3 { font-family: var(--serif); font-size: 1.35rem; font-weight: 400; }
+    .topics { display: flex; flex-direction: column; justify-content: space-between; }
+    .topics > div { padding: 1.1rem 0; }
+    .topics > div + div { border-top: 1px solid var(--rule); }
+
+    /* Project cards */
+    .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .card {
+      padding: 1.3rem 1.4rem 1.4rem;
+      border-radius: 4px;
+      background: var(--bg);
+    }
+    .card p { margin-top: 0.4rem; }
 
     /* Certification badges */
     .badges {
       display: grid;
       grid-template-columns: repeat(7, 1fr);
-      gap: 0.6rem;
-      margin: 0.8rem 0 0 1.2rem;
+      gap: 1rem;
+      margin: 0;
       padding: 0;
       list-style: none;
     }
-    .badges li { margin: 0; text-align: center; }
-    .badges li::marker { content: none; }
-    .badges a { display: block; color: var(--text); }
-    .badges img {
-      display: block;
-      width: 100%;
-      max-width: 92px;
-      height: auto;
-      margin: 0 auto;
-      transition: transform 0.15s ease;
-    }
-    .badges a:hover { text-decoration: none; }
-    .badges a:hover img { transform: translateY(-3px); }
-    .badges span {
-      display: block;
-      margin-top: 0.3rem;
-      font-size: 0.72rem;
-      line-height: 1.25;
-      color: var(--muted);
-    }
-    .badges-note {
-      margin: 0.5rem 0 0 1.2rem;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
+    .badges a { display: block; color: var(--text); text-align: center; text-decoration: none; }
+    .badges a:hover span { color: var(--accent); text-decoration: underline; }
+    .badges img { display: block; width: 92px; height: auto; margin: 0 auto; }
+    .badges span { display: block; margin-top: 0.5rem; font-size: 0.85rem; line-height: 1.3; }
+    .note { margin-top: 1.3rem; }
 
-    /* Languages */
-    .languages {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1rem;
-      margin: 0.8rem 0 0 1.2rem;
-    }
-    .lang {
-      padding: 0.8rem 1rem;
-      border: 1px solid var(--rule);
-      border-left: 3px solid var(--accent);
-      background: #fff;
-    }
-    .lang .name {
-      display: block;
-      font-size: 1.15rem;
-      font-variant: small-caps;
-      letter-spacing: 0.03em;
-    }
-    .lang .level {
-      display: block;
-      margin: 0.1rem 0 0.4rem;
-      font-weight: 700;
-    }
-    .lang .detail {
-      display: block;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-    .dots { display: flex; gap: 4px; margin-top: 0.5rem; }
-    .dots i {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: var(--rule);
-    }
-    .dots i.on { background: var(--accent); }
+    /* Experience and education */
+    .entry { display: grid; grid-template-columns: 9rem 1fr; gap: 0 1.5rem; }
+    .entry + .entry { margin-top: 1.6rem; }
+    .entry .org { font-weight: 400; }
+    .when { color: var(--muted); font-variant-numeric: tabular-nums; }
+    .entry ul { margin: 0.4rem 0 0; padding-left: 1.1rem; }
+    .entry li { margin: 0.2rem 0; }
+    .entry li::marker { color: var(--accent); }
+    .entry div p { margin-top: 0.2rem; }
 
-    .two-col {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0 2.5rem;
-    }
+    /* Term and description rows */
+    dl { margin: 0; }
+    dl > div { display: grid; grid-template-columns: 15rem 1fr; gap: 0 1.5rem; padding: 0.8rem 0; }
+    dl > div + div { border-top: 1px solid var(--rule); }
+    dl > div:first-child { padding-top: 0; }
+    dt { font-weight: 700; }
+    dd { margin: 0; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 0 3.5rem; }
+    .two-col .entry { grid-template-columns: 1fr; }
+    .two-col dl > div { grid-template-columns: 7rem 1fr; }
+    .personal { margin-top: 3rem; color: var(--muted); }
 
-    footer {
-      margin-top: 2.5rem;
-      font-size: 0.85rem;
-      color: var(--muted);
-      text-align: center;
+    /* Contact */
+    .contact { margin-top: 4rem; padding: 3.6rem 0; background: var(--bg); }
+    .contact h2 { margin-bottom: 0.6rem; padding: 0; border: 0; }
+
+    @media (max-width: 900px) {
+      .hero .wrap { grid-template-columns: 1fr 220px; gap: 2.5rem; }
+      .badges { grid-template-columns: repeat(4, 1fr); row-gap: 1.6rem; }
     }
 
     @media (max-width: 720px) {
-      main { margin: 0; padding: 2rem 1.25rem; box-shadow: none; }
-      header h1 { font-size: 2.1rem; }
-      .summary { margin: 1.4rem 0 0; }
-      .badges { grid-template-columns: repeat(4, 1fr); margin-left: 0; }
-      .languages { grid-template-columns: 1fr; margin-left: 0; }
-      .entry, .badges-note { margin-left: 0; }
-      section > ul { margin-left: 0; }
-      .entry-head { flex-direction: column; gap: 0; }
-      .two-col { grid-template-columns: 1fr; }
+      html { scroll-padding-top: 1rem; }
+      .wrap { padding: 0 1.25rem; }
+      .topbar { position: static; }
+      .brand { display: none; }
+      .topbar ul { flex: 1; flex-wrap: wrap; justify-content: space-between; gap: 0 0.4rem; font-size: 0.84rem; }
+      .hero .wrap { grid-template-columns: 1fr; gap: 1.8rem; padding-top: 2.2rem; padding-bottom: 2.6rem; }
+      .photo { width: 170px; order: -1; }
+      h1 { font-size: 3rem; }
+      .role { font-size: 1.2rem; }
+      .lead { font-size: 1.08rem; }
+      section { padding-top: 2.8rem; }
+      h2 { font-size: 1.65rem; }
+      .cards, .services { grid-template-columns: 1fr; }
+      .training { padding: 1.5rem; }
+      .badges { grid-template-columns: 1fr 1fr; gap: 1.1rem 0.9rem; }
+      .badges a { display: flex; align-items: center; gap: 0.7rem; text-align: left; }
+      .badges img { flex: none; width: 50px; margin: 0; }
+      .badges span { margin: 0; }
+      .entry, dl > div, .two-col { grid-template-columns: 1fr; }
+      .contact { margin-top: 3rem; padding: 2.8rem 0; }
     }
 
     @media print {
-      @page { size: A4; margin: 12mm 16mm 10mm; }
-      html { font-size: 9.5pt; }
-      body { background: #fff; font-size: 1rem; line-height: 1.3; }
-      main { margin: 0; padding: 0; max-width: none; box-shadow: none; border: 0; background: #fff; }
-      a { color: var(--text); }
-      header h1 { font-size: 22pt; }
-      .summary { margin-top: 0.8rem; font-size: 10.5pt; }
-      h2 { margin: 0.9rem 0 0.3rem; }
-      .entry { margin-top: 0.45rem; }
-      .badges { margin-top: 0.3rem; }
-      .badges img { max-width: 46px; }
-      .badges span { font-size: 6.5pt; margin-top: 0.1rem; }
-      .languages { gap: 0.6rem; margin-top: 0.3rem; }
-      .lang { padding: 0.3rem 0.6rem; }
-      .lang .level { margin: 0; }
-      .dots { display: none; }
-      li { margin: 0; }
-      .two-col h2 { margin-top: 0.7rem; }
-      .badges-note, footer, .pdf-link { display: none; }
+      .topbar, .actions, .skip { display: none; }
+      .card, .entry { break-inside: avoid; }
     }
   </style>
 </head>
 <body>
-<main>
-  <header>
-    <h1>Tóth, Bence</h1>
-    <p class="role">Databricks trainer and consultant, PhD</p>
-    <p class="contact">
-      Budapest, Hungary · The best way to reach me is on
-      <a href="https://www.linkedin.com/in/bencetothphd/">LinkedIn</a>
-      <span class="pdf-link">· <a href="Toth_Bence_CV.pdf">Download CV (PDF)</a></span>
-    </p>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="topbar" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#about">Bence Tóth</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#credentials">Credentials</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+  <header class="hero" id="about">
+    <div class="wrap">
+      <div>
+        <h1>Bence Tóth</h1>
+        <p class="role">Databricks trainer and consultant, PhD</p>
+        <p class="lead">I help data teams turn Databricks into reliable, production-ready data and machine learning platforms. I design and deliver hands-on training in data engineering, Spark, MLflow and generative AI, from the first notebook to production pipelines.</p>
+        <p class="place">Based in Budapest, working with international teams.</p>
+        <div class="actions">
+          <a class="button" href="https://www.linkedin.com/in/bencetothphd/">Connect on LinkedIn</a>
+          <a class="button secondary" href="Bence_Toth_Databricks_Trainer_CV.pdf">Download CV (PDF)</a>
+        </div>
+      </div>
+      <div class="photo"><img src="img/bence_toth.jpeg" alt="Portrait of Bence Tóth" width="800" height="800"></div>
+    </div>
   </header>
 
-  <p class="summary">Engineer by training, teacher by choice. I help data teams get the most out of Databricks, from their first notebook to production pipelines.</p>
-
-  <section>
-    <h2>Databricks certifications</h2>
-    <ul class="badges">
-      <li><a href="https://credentials.databricks.com/d58454e2-a109-4174-b079-369d3f3de75b" title="Databricks Certified Associate Developer for Apache Spark 3.0">
-        <img src="img/badges/spark-developer-associate.png" alt="Databricks Certified Associate Developer for Apache Spark badge" width="92" height="128">
-        <span>Spark Developer Associate</span></a></li>
-      <li><a href="https://credentials.databricks.com/f260c755-cc3d-423f-9c5c-7fefdc9fccaa" title="Databricks Certified Data Analyst Associate">
-        <img src="img/badges/data-analyst-associate.png" alt="Databricks Certified Data Analyst Associate badge" width="92" height="128">
-        <span>Data Analyst Associate</span></a></li>
-      <li><a href="https://credentials.databricks.com/e8559da3-23ce-4f98-a009-29df7627bb7b" title="Databricks Certified Data Engineer Associate">
-        <img src="img/badges/data-engineer-associate.png" alt="Databricks Certified Data Engineer Associate badge" width="92" height="128">
-        <span>Data Engineer Associate</span></a></li>
-      <li><a href="https://credentials.databricks.com/2c92df7a-6576-4c32-82b1-1a0e30b84427" title="Databricks Certified Data Engineer Professional">
-        <img src="img/badges/data-engineer-professional.png" alt="Databricks Certified Data Engineer Professional badge" width="92" height="128">
-        <span>Data Engineer Professional</span></a></li>
-      <li><a href="https://credentials.databricks.com/3145c890-139a-4820-b5b6-c4a377bcd6aa" title="Databricks Certified Machine Learning Engineer Associate">
-        <img src="img/badges/ml-associate.png" alt="Databricks Certified Machine Learning Engineer Associate badge" width="92" height="128">
-        <span>ML Engineer Associate</span></a></li>
-      <li><a href="https://credentials.databricks.com/1fed91ad-2c6d-478d-a747-37eb932032ee" title="Databricks Certified Machine Learning Professional">
-        <img src="img/badges/ml-professional.png" alt="Databricks Certified Machine Learning Professional badge" width="92" height="128">
-        <span>Machine Learning Professional</span></a></li>
-      <li><a href="https://credentials.databricks.com/1aebcefb-f1e5-4a5a-92fa-0bab0f8ea783" title="Databricks Certified Generative AI Engineer Associate">
-        <img src="img/badges/genai-engineer-associate.png" alt="Databricks Certified Generative AI Engineer Associate badge" width="92" height="128">
-        <span>Generative AI Engineer Associate</span></a></li>
-    </ul>
-    <p class="badges-note">Click a badge to verify it, or see
-      <a href="https://credentials.databricks.com/profile/bencemihlydrtth638781/wallet">all my credentials</a>.</p>
-  </section>
-
-  <section>
-    <h2>Languages</h2>
-    <div class="languages">
-      <div class="lang">
-        <span class="name">Hungarian</span>
-        <span class="level">Native</span>
-        <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+  <div class="wrap">
+    <section id="services">
+      <h2>What I help teams do</h2>
+      <div class="services">
+        <div class="training">
+          <div>
+            <h3>Learn Databricks in hands-on training</h3>
+            <p>I have developed and delivered more than 100 Databricks trainings for teams around the world.</p>
+          </div>
+          <div>
+            <h3>Build skills on the job</h3>
+            <p>I design end-to-end training programmes that take place alongside the team's daily work.</p>
+          </div>
+        </div>
+        <div class="topics">
+          <div>
+            <h3>Data engineering</h3>
+            <p>Data processing with Spark, Python and SQL, and pipelines that are ready for production.</p>
+          </div>
+          <div>
+            <h3>Machine learning and MLflow</h3>
+            <p>ML pipelines on Databricks, including the migration of existing pipelines from other platforms.</p>
+          </div>
+          <div>
+            <h3>Generative AI</h3>
+            <p>Training for teams that want to build generative AI applications on Databricks.</p>
+          </div>
+        </div>
       </div>
-      <div class="lang">
-        <span class="name">English</span>
-        <span class="level">Full professional</span>
-        <span class="detail">I teach full-day trainings in English to international audiences.</span>
-        <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
-      </div>
-      <div class="lang">
-        <span class="name">German</span>
-        <span class="level">Intermediate (B1)</span>
-        <span class="detail">B1 certificate.</span>
-        <div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <h2>Experience</h2>
-
-    <div class="entry">
-      <div class="entry-head">
-        <h3>Databricks instructor and consultant, <span class="org"><a href="https://datapao.com/">DATAPAO</a></span></h3>
-        <span class="when">2024 – present</span>
-      </div>
-      <ul>
-        <li>developed and delivered 100+ Databricks trainings globally</li>
-        <li>holding all six major Databricks certificates</li>
-        <li>built customer solutions in data processing and ML</li>
-        <li>migrated an ML pipeline from Azure to Databricks for a New Zealand based customer</li>
-        <li>developed end-to-end on-the-job training programmes for a major CEE bank and a global finance data provider</li>
-        <li>worked on proposals, field labs, technical marketing and other B2B activities</li>
-      </ul>
-    </div>
-
-    <div class="entry">
-      <div class="entry-head">
-        <h3>System engineer, <span class="org">Bosch Hungary</span></h3>
-        <span class="when">2020 – 2024</span>
-      </div>
-      <ul>
-        <li>database, backend and web frontend creation in C# for internal tools</li>
-        <li>created custom MATLAB programs based on business requirements</li>
-        <li>led a project to build a transmission test bench, coordinating external suppliers on the SW and HW side</li>
-      </ul>
-    </div>
-
-    <div class="entry">
-      <div class="entry-head">
-        <h3>Data scientist, <span class="org">BrickZ Technologies</span></h3>
-        <span class="when">2019 – 2020</span>
-      </div>
-      <ul>
-        <li>worked on processing databases, data cleaning, feature engineering</li>
-        <li>did machine learning using Python and Scala libraries</li>
-        <li>took part in projects in churn prediction and predictive maintenance</li>
-      </ul>
-    </div>
-  </section>
-
-  <section>
-    <h2>Education</h2>
-
-    <div class="entry">
-      <div class="entry-head">
-        <h3>PhD in mechanical engineering / acoustics</h3>
-        <span class="when">2014 – 2019</span>
-      </div>
-      <ul>
-        <li>researched algorithms for localising sound sources based on microphone records</li>
-        <li>teaching activity, including classrooms and supervising thesis projects</li>
-      </ul>
-    </div>
-
-    <div class="entry">
-      <div class="entry-head">
-        <h3>MSc in mechanical engineering modelling, <span class="org">BME</span></h3>
-        <span class="when">2008 – 2014</span>
-      </div>
-      <ul>
-        <li>courses and internships in the Netherlands, Belgium and Israel</li>
-      </ul>
-    </div>
-  </section>
-
-  <div class="two-col">
-    <section>
-      <h2>Commonly used tools</h2>
-      <ul>
-        <li>Python and SQL in Databricks</li>
-        <li>Declarative Automation Bundles (DABs)</li>
-        <li>MLflow</li>
-        <li>GitHub, CI/CD, deployment pipelines</li>
-        <li>AWS stack: S3, Lambda</li>
-      </ul>
     </section>
 
-    <section>
-      <h2>Hobbies</h2>
-      <ul>
-        <li>electronics</li>
-        <li>microcontroller projects</li>
-        <li>hiking</li>
-        <li>running</li>
-        <li>skiing</li>
-        <li>tennis</li>
+    <section id="credentials">
+      <h2>Credentials</h2>
+      <p class="intro">I hold seven Databricks certifications. They cover data analysis, data engineering, Spark, machine learning and generative AI. Select a badge to verify it.</p>
+      <ul class="badges">
+        <li><a href="https://credentials.databricks.com/2c92df7a-6576-4c32-82b1-1a0e30b84427">
+          <img src="img/badges/data-engineer-professional.png" alt="" width="172" height="240">
+          <span>Data Engineer Professional</span></a></li>
+        <li><a href="https://credentials.databricks.com/1fed91ad-2c6d-478d-a747-37eb932032ee">
+          <img src="img/badges/ml-professional.png" alt="" width="172" height="240">
+          <span>Machine Learning Professional</span></a></li>
+        <li><a href="https://credentials.databricks.com/1aebcefb-f1e5-4a5a-92fa-0bab0f8ea783">
+          <img src="img/badges/genai-engineer-associate.png" alt="" width="172" height="240">
+          <span>Generative AI Engineer Associate</span></a></li>
+        <li><a href="https://credentials.databricks.com/e8559da3-23ce-4f98-a009-29df7627bb7b">
+          <img src="img/badges/data-engineer-associate.png" alt="" width="172" height="240">
+          <span>Data Engineer Associate</span></a></li>
+        <li><a href="https://credentials.databricks.com/3145c890-139a-4820-b5b6-c4a377bcd6aa">
+          <img src="img/badges/ml-associate.png" alt="" width="172" height="240">
+          <span>ML Engineer Associate</span></a></li>
+        <li><a href="https://credentials.databricks.com/f260c755-cc3d-423f-9c5c-7fefdc9fccaa">
+          <img src="img/badges/data-analyst-associate.png" alt="" width="172" height="240">
+          <span>Data Analyst Associate</span></a></li>
+        <li><a href="https://credentials.databricks.com/d58454e2-a109-4174-b079-369d3f3de75b">
+          <img src="img/badges/spark-developer-associate.png" alt="" width="173" height="240">
+          <span>Spark Developer Associate</span></a></li>
       </ul>
+      <p class="note"><a href="https://credentials.databricks.com/profile/bencemihlydrtth638781/wallet">See all my Databricks credentials</a></p>
     </section>
+
+    <section id="projects">
+      <h2>Selected projects</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Training programmes for the financial sector</h3>
+          <p>I developed end-to-end, on-the-job Databricks training programmes for a major bank in Central and Eastern Europe and for a global finance data provider.</p>
+        </div>
+        <div class="card">
+          <h3>ML pipeline migration to Databricks</h3>
+          <p>I migrated a machine learning pipeline from Azure to Databricks for a customer based in New Zealand.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="entry">
+        <p class="when">2024 – present</p>
+        <div>
+          <h3>Databricks instructor and consultant, <span class="org"><a href="https://datapao.com/">DATAPAO</a></span></h3>
+          <ul>
+            <li>Develop and deliver Databricks trainings globally, more than 100 so far</li>
+            <li>Design on-the-job training programmes for enterprise customers</li>
+            <li>Build customer solutions in data processing and machine learning</li>
+            <li>Work on proposals, field labs and technical marketing</li>
+          </ul>
+        </div>
+      </div>
+      <div class="entry">
+        <p class="when">2020 – 2024</p>
+        <div>
+          <h3>System engineer, <span class="org">Bosch Hungary</span></h3>
+          <p>Built internal tools in C# and MATLAB, and led a project to build a transmission test bench with external suppliers.</p>
+        </div>
+      </div>
+      <div class="entry">
+        <p class="when">2019 – 2020</p>
+        <div>
+          <h3>Data scientist, <span class="org">BrickZ Technologies</span></h3>
+          <p>Worked on churn prediction and predictive maintenance projects in Python and Scala.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="focus">
+      <h2>Teaching and technical focus</h2>
+      <dl>
+        <div><dt>Python, SQL and Spark</dt><dd>The languages and the engine I use for data processing on Databricks.</dd></div>
+        <div><dt>MLflow</dt><dd>Experiment tracking and model management for machine learning projects.</dd></div>
+        <div><dt>Declarative Automation Bundles</dt><dd>Databricks jobs and pipelines defined as code (DABs), so teams can review and deploy them safely.</dd></div>
+        <div><dt>GitHub and CI/CD</dt><dd>Version control and automated deployment pipelines for data projects.</dd></div>
+        <div><dt>AWS</dt><dd>S3 for storage and Lambda for serverless functions.</dd></div>
+      </dl>
+    </section>
+
+    <div class="two-col">
+      <section id="education">
+        <h2>Education</h2>
+        <div class="entry">
+          <p class="when">2014 – 2019</p>
+          <div>
+            <h3>PhD in mechanical engineering / acoustics</h3>
+            <p>Researched algorithms that locate sound sources from microphone recordings. Taught classes and supervised thesis projects.</p>
+          </div>
+        </div>
+        <div class="entry">
+          <p class="when">2008 – 2014</p>
+          <div>
+            <h3>MSc in mechanical engineering modelling, <span class="org">BME</span></h3>
+            <p>Courses and internships in the Netherlands, Belgium and Israel.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="languages">
+        <h2>Languages</h2>
+        <dl>
+          <div><dt>English</dt><dd>Full professional. I teach full-day trainings in English to international audiences.</dd></div>
+          <div><dt>Hungarian</dt><dd>Native.</dd></div>
+          <div><dt>German</dt><dd>Intermediate, with a B1 certificate.</dd></div>
+        </dl>
+      </section>
+    </div>
+
+    <p class="personal">Outside work, I build electronics and microcontroller projects. I also hike, run, ski and play tennis.</p>
   </div>
 
-  <footer><a href="Toth_Bence_CV.pdf">Download this CV as a PDF</a></footer>
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Planning a Databricks training or project?</h2>
+      <p>Send me a message on LinkedIn and tell me what your team wants to achieve.</p>
+      <div class="actions">
+        <a class="button" href="https://www.linkedin.com/in/bencetothphd/">Message me on LinkedIn</a>
+        <a class="button secondary" href="https://github.com/t-bence">See my GitHub profile</a>
+      </div>
+    </div>
+  </section>
 </main>
 </body>
 </html>
